@@ -1,0 +1,6 @@
+string mode
+string direction
+---
+bool success
+string current_mode
+string message

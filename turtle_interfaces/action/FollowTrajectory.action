@@ -1,0 +1,7 @@
+bool start
+---
+bool completed
+string message
+---
+int32 current_point
+float32 distance_remaining
